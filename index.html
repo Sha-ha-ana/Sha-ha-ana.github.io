@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -129,6 +128,13 @@ p {
   border: 1px solid var(--blue);
 }
 
+/* smaller button used inside cards */
+.button.small {
+  padding: 8px 16px;
+  font-size: 13px;
+  margin: 8px 8px 0 0;
+}
+
 .section-label {
   color: var(--blue);
   letter-spacing: 3px;
@@ -221,7 +227,7 @@ footer {
 <body>
 
 <header>
-  <div class="logo">MYNAME</div>
+  <div class="logo">SHAHAANA</div>
 
   <nav>
     <a href="#home">Home</a>
@@ -241,7 +247,7 @@ footer {
   <div class="hero-content">
     <div class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</div>
 
-    <h1>Hello, I'm<br>SHAHAANA.</h1>
+    <h1>Hello, I'm<br>no.</h1>
 
     <p>
       A lifelong learner and a curious mind.
@@ -264,17 +270,12 @@ footer {
     <p>
       Welcome to my personal corner of the internet.
       I’m an Electrical and Electronics Engineering fresher from APJ Abdul Kalam Technological University, passionate about bridging circuit theory with practical hardware and simulation.
-
     </p>
 
     <p>
       Here you can learn about my background,
       professional interests, personal journey
       and the experiences that have shaped me.
-    </p>
-
-    <p>
-
     </p>
   </div>
 </section>
@@ -291,14 +292,12 @@ footer {
         <span class="tag">2026 - Present</span>
         <h3>Intern</h3>
         <p>KSERC</p>
-       
       </div>
 
       <div class="card">
         <span class="tag">2025 - 2025</span>
         <h3>Intern</h3>
         <p>KSEB</p>
-       
       </div>
     </div>
   </div>
@@ -316,19 +315,13 @@ footer {
       observations, experiences and lessons learned.
     </p>
 
-    <div class="cards">
-      <div class="card">
-        <span class="tag">PROJECT / ENTRY 01</span>
-        <h3>Project Title</h3>
-        <p>Describe the project, what you did and what you learned.</p>
-      </div>
+    <a href="work-diary.pdf" class="button" target="_blank" rel="noopener">
+      Read Work Diary
+    </a>
 
-      <div class="card">
-        <span class="tag">PROJECT / ENTRY 02</span>
-        <h3>Another Experience</h3>
-        <p>Document another important experience here.</p>
-      </div>
-    </div>
+    <a href="work-diary.pdf" class="button outline" download>
+      Download Work Diary
+    </a>
   </div>
 </section>
 
@@ -367,17 +360,13 @@ footer {
       career experience, skills and education.
     </p>
 
-    <a href="resume.pdf" class="button" target="_blank">
+    <a href="resume.pdf" class="button" target="_blank" rel="noopener">
       View My Resume
     </a>
 
-    <a href="resume.pdf.pdf" class="button outline" download>
+    <a href="resume.pdf" class="button outline" download>
       Download Resume
     </a>
-
-    <p style="font-size:13px; margin-top:20px">
-      
-    </p>
   </div>
 </section>
 
@@ -394,11 +383,14 @@ footer {
 
     <div class="cards">
       <div class="card">
-        <h3>Books</h3>
-        <p>Let's Build A Company- Harpreet S Grover & Vibhore Goyal</p>
+        <h3>Let's Build A Company</h3>
+        <p>Harpreet S Grover & Vibhore Goyal</p>
+        <a href="book-review.pdf" class="button small" target="_blank" rel="noopener">Read Review</a>
+        <a href="book-review.pdf" class="button small outline" download>Download</a>
       </div>
 
-   
+      <!-- To add another book, copy the whole <div class="card"> block above,
+           paste it here, and change the title, author and PDF file name. -->
     </div>
   </div>
 </section>
@@ -407,7 +399,7 @@ footer {
 
 <section id="contact">
   <div class="content">
-    <div class="section-label">07 / GET IN TOUCH</div>
+    <div class="section-label">GET IN TOUCH</div>
     <h2>Contact Me</h2>
 
     <p>
@@ -417,13 +409,8 @@ footer {
 
     <p>
       Email:
-      <a href="mailto:shahaana404@gmail.com">
-        shahaana404@gmail.com
-      </a>
+      <a href="mailto:shahaana404@gmail.com">shahaana404@gmail.com</a>
     </p>
-
-   
-
   </div>
 </section>
 

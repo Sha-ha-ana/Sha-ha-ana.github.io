@@ -14,6 +14,14 @@
   --blue: #93c5fd;
   --white: #ffffff;
   --muted: #bdc8d8;
+  .card {
+  transition: transform .2s, border-color .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--blue);
+}
 }
 
 * {
